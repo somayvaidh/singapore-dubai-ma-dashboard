@@ -1,0 +1,7 @@
+Indicator,Singapore_Score,Dubai_UAE_Score,Source
+Ease of Doing Business (World Bank 2020),86.2,80.9,World Bank
+FDI Openness Index,0.95,0.88,OECD
+Regulatory Quality (World Governance),2.08,0.72,World Bank WGI
+Rule of Law,1.76,0.64,World Bank WGI
+M&A Regulatory Approval Time (avg weeks),6,10,CMS/EY Reports
+Foreign Ownership Restriction (1=none),0.9,0.75,OECD FDI Index
